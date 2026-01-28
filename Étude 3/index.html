@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>SVG_V2</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css" />
+
+    <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.sound.min.js"></script>
+  </head>
+
+  <body>
+    <div class="carré1">
+      <svg
+        width="280"
+        height="280"
+        viewBox="0 0 280 280"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <!-- version corrigé "polygon" -->
+        <!-- Utiliser polygon et non rect rect créé un carré en utilisant peut 
+        de valeurs mais ne permet pas d'animer des coins indivisuellements
+        contrairement à polygon. -->
+        <polygon id="poly1" points="10,10 270,10 270,270 10,270" />
+      </svg>
+      <!-- version originale "rect" -->
+      <!-- <rect
+          x="5"
+          y="5"
+          width="270" ❌ inutile pour polygon
+          height="270" ❌ inutile pour polygon
+          fill="#7CFEFE"
+          stroke="black"
+          stroke-width="10"
+        />
+      </svg> -->
+    </div>
+    <div class="carré2">
+      <?xml version="1.0" encoding="UTF-8"?>
+      <svg
+        id="carrés"
+        xmlns="http://www.w3.org/2000/svg"
+        width="280"
+        height="280"
+        viewBox="0 0 280 280"
+      >
+        <polygon id="poly2" points="10,10 270,10 270,270 10,270" />
+      </svg>
+    </div>
+    <script src="sketch.js"></script>
+  </body>
+</html>

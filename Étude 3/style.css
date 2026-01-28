@@ -1,0 +1,51 @@
+html,
+body {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+}
+
+canvas {
+  display: block;
+}
+
+svg {
+  overflow: visible;
+}
+
+#poly1 {
+  fill: var(--fill);
+  stroke: var(--stroke);
+  /* stroke-miterlimit: 10; */
+  stroke-width: var(--strokeWidth);
+}
+
+#poly2 {
+  fill: var(--fill);
+  stroke: var(--stroke);
+  /* stroke-miterlimit: 10; */
+  stroke-width: var(--strokeWidth);
+}
+
+.carré1,
+.carré2 {
+  position: absolute;
+}
+
+.carré1 {
+  left: 75vw;
+  top: 50vh;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.carré2 {
+  left: 25vw;
+  top: 50vh;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
